@@ -1,0 +1,9 @@
+# Lượt 2 (after, c2 bản v2). 18 frame c2 có review_reason nhưng can_review=false (REVIEW_FLAG 60-69, 118-125).
+# Nếu QC giữ quyết định riêng (gaze 55-79 và 334-337 = unknown, head 74 = unknown) thì thêm 29 frame -> 47/1440 = 3,26 %, vẫn <= 5 %.
+layers:
+  - {name: A_state_frames, sample_n: 1440, confirmed_errors: 18}
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 0}
+  - {name: B_events, sample_n: 4, confirmed_errors: 0, critical_unresolved: 0}
+permission_ok: true
+reference_ok: true
+review_complete: true

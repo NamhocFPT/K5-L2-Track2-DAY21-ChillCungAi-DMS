@@ -1,0 +1,11 @@
+# Lượt 1 (before). Mẫu số tách riêng theo tầng. Nguồn: diff work/before -> work/after (manifest gốc) + qc/review_log.csv
+# A_state_frames: 124 frame c2 đã sửa sau review (20-30, 55-79, 118-125, 162-180, 211-228, 251-259, 267-295, 334-338)
+# A_landmark_points: 26 điểm c2r (mắt/lông mày sau kính râm để visible) đã sửa thành occluded + sunglasses
+# B_events: 4/8 event sai ở c2 (phone 20-30, 74, 267-295; eyes_closed 334-337), đều đã bỏ ở after
+layers:
+  - {name: A_state_frames, sample_n: 1440, confirmed_errors: 124}
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 26}
+  - {name: B_events, sample_n: 8, confirmed_errors: 4, critical_unresolved: 0}
+permission_ok: true
+reference_ok: true
+review_complete: true

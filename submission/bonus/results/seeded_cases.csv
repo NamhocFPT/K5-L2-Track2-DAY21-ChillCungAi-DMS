@@ -1,0 +1,17 @@
+case_id,kind,description,ground_truth,expected_rule,prediction,rules_fired,correct_rule,base_check_flags
+I01,invalid,eyes_closed 15 frame (dưới ngưỡng 1 frame),flag,X_TEMPORAL_NEAR_THRESHOLD,flag,X_TEMPORAL_NEAR_THRESHOLD,yes,
+I02,invalid,eyes_closed 17 frame (trên ngưỡng 1 frame),flag,X_TEMPORAL_NEAR_THRESHOLD,flag,X_TEMPORAL_NEAR_THRESHOLD,yes,
+I03,invalid,yawn 29 frame,flag,X_TEMPORAL_NEAR_THRESHOLD,flag,X_TEMPORAL_NEAR_THRESHOLD,yes,
+I04,invalid,gaze=phone 31 frame,flag,X_TEMPORAL_NEAR_THRESHOLD,flag,X_TEMPORAL_NEAR_THRESHOLD,yes,
+I05,invalid,yawn 20 + 2 frame unknown + 15,flag,X_TEMPORAL_BROKEN_EVENT,flag,X_TEMPORAL_BROKEN_EVENT;X_TEMPORAL_STATE_ISLAND,yes,UNKNOWN_NO_REASON
+I06,invalid,eyes_closed 10 + 1 frame open + 10,flag,X_TEMPORAL_BROKEN_EVENT,flag,X_TEMPORAL_BROKEN_EVENT,yes,
+I07,invalid,gaze=phone island 1 frame,flag,X_TEMPORAL_STATE_ISLAND,flag,X_TEMPORAL_STATE_ISLAND,yes,
+I08,invalid,head=down island 2 frame,flag,X_TEMPORAL_STATE_ISLAND,flag,X_TEMPORAL_STATE_ISLAND,yes,
+V01,valid,chớp mắt 3 frame,no_flag,,no_flag,,n/a,
+V02,valid,eyes_closed 25 frame (xa ngưỡng),no_flag,,no_flag,,n/a,
+V03,valid,gaze=phone 45 frame,no_flag,,no_flag,,n/a,
+V04,valid,2 lần ngáp 15 frame cách nhau 8 frame,no_flag,,no_flag,,n/a,
+V05,valid,quay đầu trái 4 frame,no_flag,,no_flag,,n/a,
+V06,valid,gaze=unknown 1 frame có review_reason=blur,no_flag,,no_flag,,n/a,
+V07,valid,eye=half 2 frame,no_flag,,no_flag,,n/a,
+V08,valid,mouth=talk 10 frame,no_flag,,no_flag,,n/a,

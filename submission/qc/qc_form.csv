@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g01-c1,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A2,g01-c1,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A3,g01-c1,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A4,g01-c1,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A5,g01-c1,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A6,g01-c1,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A7,g01-c1,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A8,g01-c1,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B1,g01-c1,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B2,g01-c1,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B3,g01-c1,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B4,g01-c1,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B5,g01-c1,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B6,g01-c1,,review_ok,EVENT_DURATION-af1e991e14,"eyes_closed 468-479 chạm cuối clip: true + partial_event, công cụ để pending",Thức,2026-12-07,dms-lab-v1.1
+B,B7,g01-c1,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A6,g01-c1r,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A7,g01-c1r,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A8,g01-c1r,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A1,g01-c2,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A2,g01-c2,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A3,g01-c2,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A4,g01-c2,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A5,g01-c2,,fail,REVIEW_FLAG-0fb864151c;REVIEW_FLAG-9fc2b81365,"After v2: đã thêm review_reason cho mọi đoạn unknown, nhưng 60-69 và 118-125 chưa tick can_review (18 frame)",Thức,2026-12-07,dms-lab-v1.1
+A,A6,g01-c2,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A7,g01-c2,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A8,g01-c2,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B1,g01-c2,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B2,g01-c2,,fail_fixed,EVENT_DURATION-7ea191f521;EVENT_DURATION-8339dfec1e;EVENT_DURATION-356c578ac4;EVENT_DURATION-fe6d20becf,"Before: 4 event dưới ngưỡng (phone 11/1/29 frame, eyes_closed 4 frame); after đã đặt false",Thức,2026-12-07,dms-lab-v1.1
+B,B3,g01-c2,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B4,g01-c2,,fail_fixed,EVENT_STATE_CONFLICT-ad26acd7d0;EVENT_UNKNOWN-41f0f9a1a7,Before: phone_event=true khi gaze=road/unknown; after đã bỏ,Thức,2026-12-07,dms-lab-v1.1
+B,B5,g01-c2,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B6,g01-c2,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B7,g01-c2,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A6,g01-c2r,,fail_fixed,,Before: mắt/lông mày sau kính râm để visible (26 điểm); after đổi occluded + sunglasses (v2 thống nhất reason),Thức,2026-12-07,dms-lab-v1.1
+A,A7,g01-c2r,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A8,g01-c2r,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A1,g01-c3,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A2,g01-c3,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A3,g01-c3,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A4,g01-c3,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A5,g01-c3,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A6,g01-c3,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A7,g01-c3,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A8,g01-c3,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B1,g01-c3,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B2,g01-c3,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B3,g01-c3,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B4,g01-c3,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B5,g01-c3,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B6,g01-c3,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+B,B7,g01-c3,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A6,g01-c3r,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A7,g01-c3r,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1
+A,A8,g01-c3r,,pass,,Reviewed against CVAT annotation and dms-lab-v1.1; automatic check has 0 error and 0 blocker.,Thức,2026-12-07,dms-lab-v1.1

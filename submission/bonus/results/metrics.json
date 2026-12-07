@@ -1,0 +1,29 @@
+{
+  "carrier_clip": "g01-c1",
+  "window_start_frame": 365,
+  "cases": 16,
+  "tp": 8,
+  "fp": 0,
+  "fn": 0,
+  "tn": 8,
+  "precision": 1.0,
+  "recall": 1.0,
+  "false_positive_rate": 0.0,
+  "base_check_detects_invalid": 1,
+  "base_check_invalid_total": 8,
+  "real_before_flags": 7,
+  "real_before_by_rule": {
+    "X_TEMPORAL_NEAR_THRESHOLD": 6,
+    "X_TEMPORAL_BROKEN_EVENT": 0,
+    "X_TEMPORAL_STATE_ISLAND": 1
+  },
+  "real_before_overlap_confirmed_errors": 2,
+  "real_after_flags": 5,
+  "real_after_by_rule": {
+    "X_TEMPORAL_NEAR_THRESHOLD": 5,
+    "X_TEMPORAL_BROKEN_EVENT": 0,
+    "X_TEMPORAL_STATE_ISLAND": 0
+  },
+  "real_after_overlap_confirmed_errors": 0,
+  "note": "Seeded experiment trên 1 clip thật + chạy trên dữ liệu thật của nhóm; không phải đánh giá trên tập độc lập."
+}

@@ -1,0 +1,13 @@
+run,rule_id,clip_id,start,end,field,observed,overlaps_review_log
+before,X_TEMPORAL_NEAR_THRESHOLD,g01-c1,331,359,yawn_event,mouth=yawn 29 frames (ngưỡng 30); yawn_event=false,
+before,X_TEMPORAL_NEAR_THRESHOLD,g01-c1,18,33,eyes_closed_event,eye=closed 16 frames (ngưỡng 16); eyes_closed_event=true,
+before,X_TEMPORAL_NEAR_THRESHOLD,g01-c1,278,293,eyes_closed_event,eye=closed 16 frames (ngưỡng 16); eyes_closed_event=true,
+before,X_TEMPORAL_NEAR_THRESHOLD,g01-c2,267,295,phone_event,gaze=phone 29 frames (ngưỡng 30); phone_event=true,EVENT_DURATION:fixed
+before,X_TEMPORAL_STATE_ISLAND,g01-c2,74,74,head,head=unknown 1 frame giữa head=front,EVENT_DURATION:fixed;EVENT_UNKNOWN:fixed;UNKNOWN_NO_REASON:fixed
+before,X_TEMPORAL_NEAR_THRESHOLD,g01-c3,282,311,yawn_event,mouth=yawn 30 frames (ngưỡng 30); yawn_event=true,
+before,X_TEMPORAL_NEAR_THRESHOLD,g01-c3,15,29,eyes_closed_event,eye=closed 15 frames (ngưỡng 16); eyes_closed_event=false,
+after,X_TEMPORAL_NEAR_THRESHOLD,g01-c1,331,359,yawn_event,mouth=yawn 29 frames (ngưỡng 30); yawn_event=false,
+after,X_TEMPORAL_NEAR_THRESHOLD,g01-c1,18,33,eyes_closed_event,eye=closed 16 frames (ngưỡng 16); eyes_closed_event=true,
+after,X_TEMPORAL_NEAR_THRESHOLD,g01-c1,278,293,eyes_closed_event,eye=closed 16 frames (ngưỡng 16); eyes_closed_event=true,
+after,X_TEMPORAL_NEAR_THRESHOLD,g01-c3,282,311,yawn_event,mouth=yawn 30 frames (ngưỡng 30); yawn_event=true,
+after,X_TEMPORAL_NEAR_THRESHOLD,g01-c3,15,29,eyes_closed_event,eye=closed 15 frames (ngưỡng 16); eyes_closed_event=false,
